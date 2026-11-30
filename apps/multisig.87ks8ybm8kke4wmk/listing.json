@@ -1,9 +1,9 @@
 {
   "ref": "87ks8ybm8kke4wmkhtzwabyh7bttgd5yqbeft7n5tkiausrtma5o/multisig",
-  "sequence": 1,
-  "digest": "Ghr-sweHS5QRn4ntIx8lOcWbKvRP7enCCV-BcYGWnvA",
+  "sequence": 2,
+  "digest": "TPleBWP4cKEczNrDmY2jIvOM-S9JapwtxmKtJRhlKUE",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/vforvilela/ghostly-multisig@b4614fe48a420e356e9ddc9ba609f8f6e5a015b4/app.ghostlyapp",
+    "https://cdn.jsdelivr.net/gh/vforvilela/ghostly-multisig@bc50d0840f1a3475e6c66f23898c63a1bac34056/app.ghostlyapp",
     "https://raw.githubusercontent.com/vforvilela/ghostly-multisig/HEAD/app.ghostlyapp"
   ],
   "title": "Multisig",
