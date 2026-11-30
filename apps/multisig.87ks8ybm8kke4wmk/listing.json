@@ -1,0 +1,16 @@
+{
+  "ref": "87ks8ybm8kke4wmkhtzwabyh7bttgd5yqbeft7n5tkiausrtma5o/multisig",
+  "sequence": 2,
+  "digest": "TPleBWP4cKEczNrDmY2jIvOM-S9JapwtxmKtJRhlKUE",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/vforvilela/ghostly-multisig@bc50d0840f1a3475e6c66f23898c63a1bac34056/app.ghostlyapp",
+    "https://raw.githubusercontent.com/vforvilela/ghostly-multisig/HEAD/app.ghostlyapp"
+  ],
+  "title": "Multisig",
+  "tagline": "Pass a multisig transaction between co-signers in your chat",
+  "category": "Tools",
+  "developer": "vforvilela",
+  "submitter": "vforvilela",
+  "repo": "https://github.com/vforvilela/ghostly-multisig",
+  "support": "https://github.com/vforvilela/ghostly-multisig/issues"
+}
